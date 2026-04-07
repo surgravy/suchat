@@ -1,0 +1,10 @@
+{
+  "durationMs": 12000,
+  "maxRange": 20,
+  "chatProximityRange": 20,
+  "maxLength": 160,
+  "rateLimitBurstCount": 6,
+  "rateLimitWindowMs": 10000,
+  "rateLimitPenaltyMs": 15000,
+  "trySuccessChance": 0.5
+}

@@ -1,0 +1,87 @@
+/*
+ * Minimal transparent chat skin (default cfx chat markup).
+ * Active when: setr chat_theme suChat
+ */
+
+#app {
+  color: rgba(244, 246, 252, 0.94);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family:
+    'Segoe UI',
+    'SF Pro Text',
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.chat-window {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  /* Stock is 22% tall with input at 23.8% — leaves a noticeable strip. Shorter
+     window + matched input top pulls the textbox up under the log. */
+  height: 20.8% !important;
+}
+
+.chat-messages {
+  font-size: 1.62vh;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-shadow:
+    0 0.08vh 0.35vh rgba(0, 0, 0, 0.85),
+    0 0 1.2vh rgba(0, 0, 0, 0.45);
+  /* Default margin: 1% on all sides — less bottom padding tightens last line vs input */
+  margin: 0.6% 1% 0.2% 1% !important;
+}
+
+/* Default top: 23.8%. Align with window bottom (1.5% + 20.8% ≈ 22.3%) + small gap */
+.chat-input {
+  top: 21.85% !important;
+}
+
+.msg {
+  margin-bottom: 0.45vh;
+}
+
+.chat-input > div.input {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+textarea {
+  background-color: transparent !important;
+  color: rgba(244, 246, 252, 0.96) !important;
+}
+
+textarea::placeholder {
+  color: rgba(200, 205, 218, 0.55);
+}
+
+.suggestions {
+  background-color: transparent !important;
+  border: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  text-shadow:
+    0 0.08vh 0.35vh rgba(0, 0, 0, 0.85),
+    0 0 1.2vh rgba(0, 0, 0, 0.45);
+}
+
+.prefix {
+  color: rgba(186, 194, 210, 0.88) !important;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.help,
+.disabled {
+  color: rgba(168, 176, 190, 0.82) !important;
+}
+
+.chat-hide-state {
+  opacity: 0.75;
+}
